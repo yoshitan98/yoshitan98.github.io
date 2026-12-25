@@ -1,14 +1,15 @@
 <html>
 
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta http-equiv="Content-Type"
+content="text/html; charset=utf-8">
 <meta name="GENERATOR" content="Microsoft FrontPage Express 2.0">
 <title>FrontPage Express 2.0</title>
 </head>
 
 <body bgcolor="#FFFFFF">
 
-<p><font size="5"><strong>FrontPage Express 2.0</strong></font>　　2025/9/3更新</p>
+<p><font size="5"><strong>FrontPage Express 2.0</strong></font>　　2026/12/25更新</p>
 
 <p>　</p>
 
@@ -16,22 +17,23 @@
 3.2までしかサポートしていない FrontPage Express 2.0
 で充分なので、今でもそれ使っている。<br>
 <br>
-サポート切れのソフトを使うと脆弱性がなんたらかんたらと言い出す方がいるが、そんな古いソフトを狙う人はおらず、世間で対策が普及している中でセキュリティー問題が起こるとは思えず、気にしてしない。<br>
+サポート切れのソフトを使うと脆弱性がなんたらかんたらと言い出す方がいるが、そんな古いソフトを狙う者はおらず、世間で対策が普及している中でセキュリティー問題が起こるとも思えず、気にしてしない。<br>
 <br>
-文字コードはutf-8が使えないのでshift-isを使えばよい。jisを使うと文字列の漢字INエスケープシーケンスと漢字OUTエスケープシーケンスがモダンブラウザーで文字化けすることがある。FrontPage
-Expressが書き込む特定のエスケープシーケンスが存在すると文字化けするようだ。ちなみにjisをサポートしているテキストエディターやhtmlエディターのある種のもので読み込んで上書きすると
-そのエスケープシーケンスが書き換わって文字化けしなくなるようだ。<br>
+文字コードはutf-8が使えないのでshift-isを使えばよい。Windows
+XP以降のWindowsでFrontPage Expressを起動して作成したjisコードは漢字INエスケープシーケンスと漢字OUTエスケープシーケンスが現在のブラウザーでは文字化けすることがある。ちなみに今でもisコードをサポートしているテキストエディターで上書きする文字化けしなくなる。<br>
 <br>
-また、pngには対応しておらずhtmlを保存しようとすると「この画像をファイルに保存しますか」と出てgifへの保存を誘導される。「いいえ」にして、後でテキストエディターで
+また、pngには対応しておらずhtmlを保存しようとすると「この画像をファイルに保存しますか」と出てgifへの保存へ誘導される。「いいえ」にして、後でテキストエディターでhtml中の
 *.gif を *.png に書き換えればよい。<br>
 <br>
-<a href="https://www.eonet.ne.jp/~ninufuabushi/pc/urawaza.htm" target="_blank">Windows 2000 にFrontPage Express
+<a href="https://www.eonet.ne.jp/~ninufuabushi/pc/urawaza.htm"
+target="_blank">Windows 2000 にFrontPage Express
 をインストールする</a><br>
 <br>
 というページがあるが、同じ方法でWindows 11にもインストールできる。ただしアンインストーラーは作成されないから必要になった時には
 &quot;fpxsetup.vbs&quot; や &quot;fpxpress.inf&quot; を読み解いて手動でアンインストールを行う必要がある。<br>
 <br>
-その方法でインストールした後のフォルダー構成は<a href="folders.txt" target="_blank">この通り</a>。&quot;msencode.dll&quot;
+その方法でインストールした後のフォルダー構成は<a
+href="folders.txt" target="_blank">この通り</a>。&quot;msencode.dll&quot;
 だけはWindows 7よりも前のPCの C:\WINDOWS\SYSTEM32
 からコピーをして来て bin フォルダに入れる必要がある。私は古いWindows
 XP機から持って来たが、ネット検索するとダウンロードできるサイトもあった（使用は自己責任で）。<br>
@@ -48,14 +50,16 @@ XP機から持って来たが、ネット検索するとダウンロードでき
 <br>
 今 &quot;FPESETUP.CAB&quot; の入ったCD-ROMを入手するのはもう難しいと思うが、ネット上を探すとあるものですね。インターネットアーカイブでも公式ファイルはもう入手できないが
 たとえば<br>
-<a href="https://web.archive.org/web/20040610031539/http://muryohp.s18.xrea.com/fpe_dl.shtm" target="_blank">https://web.archive.org/web/20040610031539/http://muryohp.s18.xrea.com/fpe_dl.shtm</a><br>
-とか。これを使用するのは違法には違いないけれど今更違法性は低いだろう。ちなみにそのファイルは私が持っているファイルと完全に一致した。<br>
+<a
+href="https://web.archive.org/web/20040610031539/http://muryohp.s18.xrea.com/fpe_dl.shtm"
+target="_blank">https://web.archive.org/web/20040610031539/http://muryohp.s18.xrea.com/fpe_dl.shtm</a><br>
+とか。これを使用するのは違法には違いないけれど今更違法性は低いだろう。ちなみにそのファイルは私が持っている正規ファイルと完全に一致した。<br>
 <br>
 あるいは、古いPCに FrontPage Express 2.0
 がインストールされていれば、そのインストールフォルダをコピーして来てポータブルプログラムとして使えるのではないかな。<br>
 <br>
 githubのようにutf-8しか受け付けないサーバーの場合はhtmlをnkfコマンド等でutf-8に変換してヘッダー内のcharsetを
-charset=utf-8 と書き換えればよろし。</p>
+charset=utf-8 と書き換えればよい。</p>
 
 <p>　</p>
 
